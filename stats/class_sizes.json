@@ -1,0 +1,57 @@
+{
+  "columns": [
+    "Class",
+    "Object count",
+    "Avg area (%)",
+    "Max area (%)",
+    "Min area (%)",
+    "Min height (px)",
+    "Min height (%)",
+    "Max height (px)",
+    "Max height (%)",
+    "Avg height (px)",
+    "Avg height (%)"
+  ],
+  "data": [
+    [
+      "line",
+      12365,
+      6.1551,
+      82.8125,
+      0.0513,
+      9.0,
+      1.4062,
+      644.0,
+      100.625,
+      192.14,
+      30.0222
+    ],
+    [
+      "block",
+      8239,
+      24.4593,
+      97.8125,
+      0.0806,
+      10.0,
+      1.5625,
+      645.0,
+      100.7812,
+      372.97,
+      58.2764
+    ],
+    [
+      "pit",
+      1412,
+      2.4189,
+      81.7188,
+      0.0244,
+      10.0,
+      1.5625,
+      640.0,
+      100.0,
+      99.13,
+      15.4891
+    ]
+  ],
+  "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+}

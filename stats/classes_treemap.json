@@ -1,0 +1,23 @@
+{
+  "type": "treemap",
+  "title": "Average area of class objects on image",
+  "series": [
+    {
+      "data": [
+        {
+          "x": "line",
+          "y": 11.1058
+        },
+        {
+          "x": "block",
+          "y": 35.4977
+        },
+        {
+          "x": "pit",
+          "y": 3.4258
+        }
+      ]
+    }
+  ],
+  "value_unit": "%"
+}

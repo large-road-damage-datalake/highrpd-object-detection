@@ -1,0 +1,22 @@
+{
+  "type": "bar",
+  "title": "Class Distribution",
+  "data": {
+    "labels": [
+      "pit",
+      "line",
+      "block"
+    ],
+    "values": [
+      1412,
+      12365,
+      8239
+    ],
+    "total": 22016,
+    "percentages": [
+      6.41,
+      56.16,
+      37.42
+    ]
+  }
+}

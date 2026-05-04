@@ -1,0 +1,32 @@
+{
+  "total_images": 11696,
+  "total_annotations": 22016,
+  "total_classes": 3,
+  "annotated_images": 11696,
+  "annotation_coverage": 1.0,
+  "image_resolution_histogram": {
+    "640x640": 11696
+  },
+  "resolution_details": [
+    {
+      "resolution": "640x640",
+      "count": 11696
+    }
+  ],
+  "splits_breakdown": {
+    "data": {
+      "images": 11696,
+      "annotations": 22016,
+      "annotated_images": 11696,
+      "annotation_coverage": 1.0,
+      "classes": {
+        "pit": 1412,
+        "line": 12365,
+        "block": 8239
+      },
+      "image_resolution_histogram": {
+        "640x640": 11696
+      }
+    }
+  }
+}

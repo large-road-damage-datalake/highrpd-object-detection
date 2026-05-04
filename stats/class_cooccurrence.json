@@ -1,0 +1,27 @@
+{
+  "type": "matrix",
+  "labels": [
+    "block",
+    "line",
+    "pit"
+  ],
+  "data": [
+    [
+      5677,
+      1411,
+      195
+    ],
+    [
+      1411,
+      6853,
+      296
+    ],
+    [
+      195,
+      296,
+      997
+    ]
+  ],
+  "title": "Co-occurrence Matrix",
+  "description": "Cell [i,j] is number of images that contain both classes i and j."
+}

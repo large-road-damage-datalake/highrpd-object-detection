@@ -1,0 +1,279 @@
+{
+  "samples": [
+    {
+      "file": "sample_01_c1_line.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\1x00004_640_06_05.jpg",
+      "classes": [
+        "line"
+      ],
+      "num_classes": 1,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_01_c1_line_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_02_c2_block-line.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\DJI_20230707094543_0005_640_05_05.jpg",
+      "classes": [
+        "block",
+        "line"
+      ],
+      "num_classes": 2,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_02_c2_block-line_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_03_c2_line-pit.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\1x00124_640_02_11.jpg",
+      "classes": [
+        "line",
+        "pit"
+      ],
+      "num_classes": 2,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_03_c2_line-pit_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_04_c1_line.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\1x00135_640_12_10.jpg",
+      "classes": [
+        "line"
+      ],
+      "num_classes": 1,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_04_c1_line_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_05_c2_line-pit.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\1x00062_640_13_03.jpg",
+      "classes": [
+        "line",
+        "pit"
+      ],
+      "num_classes": 2,
+      "objects": 9,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_05_c2_line-pit_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_06_c1_line.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\1x00060_640_00_04.jpg",
+      "classes": [
+        "line"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_06_c1_line_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_07_c1_block.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\DJI_20230707094721_0095_640_07_08.jpg",
+      "classes": [
+        "block"
+      ],
+      "num_classes": 1,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_07_c1_block_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_08_c1_line.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\DJI_20230707095048_0295_640_06_04.jpg",
+      "classes": [
+        "line"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_08_c1_line_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_09_c1_block.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\DJI_20230707094721_0095_640_03_04.jpg",
+      "classes": [
+        "block"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_09_c1_block_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_10_c1_line.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\1x00165_640_12_07.jpg",
+      "classes": [
+        "line"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_10_c1_line_annotation.txt",
+      "class_map": {
+        "0": "line",
+        "1": "block",
+        "2": "pit"
+      },
+      "slider_ready": true
+    }
+  ],
+  "count": 10,
+  "slider_pairs": 10
+}
