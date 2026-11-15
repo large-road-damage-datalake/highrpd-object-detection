@@ -4,7 +4,7 @@
     "id": "highrpd-object-detection",
     "name": "HighRPD",
     "short_name": "highrpd-od",
-    "description": "Object detection packaging of HighRPD, a high-altitude UAV pavement distress dataset with line, block, and pit classes.",
+    "description": "Object detection packaging of HighRPD, a high-altitude UAV pavement distress dataset with line, block, and pit classes. Images are 640x640 tiles cropped from 546 original 8192x5460 captures taken at 50 m.",
     "year": 2024
   },
   "project_context": {
@@ -181,8 +181,13 @@
         "annotation_coverage": 1.0,
         "dataset_size": "1.61 GB",
         "dataset_size_bytes": 1725726711,
-        "dataset_file_count": 23392
+        "dataset_file_count": 23392,
+        "annotated": true
       }
+    },
+    "n_images_in_annotated_splits": 11696,
+    "integrity": {
+      "boxes_clipped_to_image": 55
     }
   },
   "geographic_coverage": {
@@ -194,10 +199,10 @@
         "annotation_coverage": 1.0
       }
     ],
-    "temporal_scope": "Captured in Shanxi Province, China; published 2024"
+    "temporal_scope": "Captured in Shanxi Province, China; dataset published 2024-10-09, Data in Brief article April 2025"
   },
   "quality_assurance": {
-    "annotation_quality": "Annotations created with Labelbox and DarkLabel with multi-round verification",
+    "annotation_quality": "Annotations created with Labelbox and DarkLabel after multiple rounds of annotation and verification. Images were cropped into 640x640 tiles with black padding where necessary; 55 boxes extend past the tile edge (mostly by a few pixels) and are clipped in the statistics. The article's Table 1 lists 11,266 images while its text and the dataset give 11,696.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset"
   },
@@ -277,7 +282,7 @@
   ],
   "source_publication": {
     "dataset_doi": "10.17632/sywswj7djj.1",
-    "article_doi": "Not provided",
+    "article_doi": "10.1016/j.dib.2025.111377",
     "article_title": "HighRPD: A high-altitude drone dataset of road pavement distress",
     "journal": "Data in Brief",
     "year": 2025
