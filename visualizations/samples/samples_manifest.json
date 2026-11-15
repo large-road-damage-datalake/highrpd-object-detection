@@ -112,7 +112,7 @@
     },
     {
       "file": "sample_05_c2_line-pit.jpg",
-      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\1x00062_640_13_03.jpg",
+      "source": "D:/PhD/Datasets/object_detection/HighRPD/images\\dji_20231030152017_0040_640_05_06.jpg",
       "classes": [
         "line",
         "pit"
