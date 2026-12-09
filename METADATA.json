@@ -106,7 +106,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
         "canonical_name": "crack.block",
@@ -128,7 +129,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks dividing the pavement into roughly rectangular blocks, typically from shrinkage rather than traffic."
       },
       {
         "canonical_name": "pothole",
@@ -150,7 +152,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       }
     ],
     "damage_types": [
