@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "DJI M300 RTK UAV with Zenmuse P1 camera (35 mm lens)",
@@ -62,7 +62,10 @@
           "description": "Line cracks (linear pavement distress)",
           "color": "#E64A19",
           "canonical_name": "crack",
-          "instances": 12365
+          "instances": 12365,
+          "source_values": [
+            0
+          ]
         },
         {
           "id": 2,
@@ -70,7 +73,10 @@
           "description": "Block cracks (intersecting crack network)",
           "color": "#3949AB",
           "canonical_name": "crack.block",
-          "instances": 8239
+          "instances": 8239,
+          "source_values": [
+            1
+          ]
         },
         {
           "id": 3,
@@ -78,13 +84,19 @@
           "description": "Pit or pothole distress",
           "color": "#6A1B9A",
           "canonical_name": "pothole",
-          "instances": 1412
+          "instances": 1412,
+          "source_values": [
+            2
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "yolo_class_index"
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack",
@@ -105,7 +117,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
         "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
@@ -128,7 +140,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks dividing the pavement into roughly rectangular blocks, typically from shrinkage rather than traffic."
       },
@@ -151,7 +163,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       }
