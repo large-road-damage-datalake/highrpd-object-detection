@@ -4,7 +4,7 @@
     "id": "highrpd-object-detection",
     "name": "HighRPD",
     "short_name": "highrpd-od",
-    "description": "Object detection packaging of HighRPD, a high-altitude UAV pavement distress dataset with line, block, and pit classes. Images are 640x640 tiles cropped from 546 original 8192x5460 captures taken at 50 m.",
+    "description": "HighRPD is a high-altitude UAV pavement distress dataset with line, block, and pit classes. Images are 640x640 tiles cropped from 546 original 8192x5460 captures taken at 50 m.",
     "year": 2024
   },
   "project_context": {
